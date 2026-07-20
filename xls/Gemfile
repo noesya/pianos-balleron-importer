@@ -1,0 +1,8 @@
+source "https://rubygems.org"
+git_source(:github) { |repo| "https://github.com/#{repo}.git" }
+
+gem 'byebug'
+gem 'dotenv'
+gem 'httparty'
+gem 'roo'
+gem 'osuny_api', :git => 'https://github.com/osunyorg/api.git'

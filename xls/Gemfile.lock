@@ -1,0 +1,63 @@
+GIT
+  remote: https://github.com/osunyorg/api.git
+  revision: fee8c38bc020c9ad27332bbdb69f696acacb169c
+  specs:
+    osuny_api (1.1.0)
+      json (~> 2.1, >= 2.1.0)
+      typhoeus (~> 1.0, >= 1.0.1)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+    base64 (0.3.0)
+    bigdecimal (4.1.2)
+    byebug (13.0.0)
+      reline (>= 0.6.0)
+    csv (3.3.5)
+    dotenv (3.2.0)
+    ethon (0.18.0)
+      ffi (>= 1.15.0)
+      logger
+    ffi (1.17.4-arm64-darwin)
+    ffi (1.17.4-x86_64-darwin)
+    httparty (0.24.2)
+      csv
+      mini_mime (>= 1.0.0)
+      multi_xml (>= 0.5.2)
+    io-console (0.8.2)
+    json (2.21.1)
+    logger (1.7.0)
+    mini_mime (1.1.5)
+    multi_xml (0.9.1)
+      bigdecimal (>= 3.1, < 5)
+    nokogiri (1.19.4-arm64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.19.4-x86_64-darwin)
+      racc (~> 1.4)
+    racc (1.8.1)
+    reline (0.6.3)
+      io-console (~> 0.5)
+    roo (3.0.0)
+      base64 (~> 0.2)
+      csv (~> 3)
+      logger (~> 1)
+      nokogiri (~> 1)
+      rubyzip (>= 3.0.0, < 4.0.0)
+    rubyzip (3.4.1)
+    typhoeus (1.6.0)
+      ethon (>= 0.18.0)
+
+PLATFORMS
+  arm64-darwin-22
+  arm64-darwin-24
+  x86_64-darwin-22
+
+DEPENDENCIES
+  byebug
+  dotenv
+  httparty
+  osuny_api!
+  roo
+
+BUNDLED WITH
+   2.4.6
