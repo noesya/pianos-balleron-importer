@@ -20,12 +20,13 @@ GEM
       logger
     ffi (1.17.4-arm64-darwin)
     ffi (1.17.4-x86_64-darwin)
+    ffi (1.17.4-x86_64-linux-gnu)
     httparty (0.24.2)
       csv
       mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
     io-console (0.8.2)
-    json (2.21.1)
+    json (2.21.2)
     logger (1.7.0)
     mini_mime (1.1.5)
     multi_xml (0.9.1)
@@ -33,6 +34,8 @@ GEM
     nokogiri (1.19.4-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.19.4-x86_64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.19.4-x86_64-linux-gnu)
       racc (~> 1.4)
     racc (1.8.1)
     reline (0.6.3)
@@ -51,6 +54,7 @@ PLATFORMS
   arm64-darwin-22
   arm64-darwin-24
   x86_64-darwin-22
+  x86_64-linux
 
 DEPENDENCIES
   byebug
